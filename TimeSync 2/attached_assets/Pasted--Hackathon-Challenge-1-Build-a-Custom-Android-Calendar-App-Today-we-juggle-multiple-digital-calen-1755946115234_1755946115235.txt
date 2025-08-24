@@ -1,0 +1,48 @@
+🚀 Hackathon Challenge 1: Build a Custom Android Calendar App
+Today we juggle multiple digital calendars across platforms like Google, Apple, and Outlook. Switching between them to manage schedules, invites, and events can be messy and time-consuming. Your challenge is to design and develop an Android application that aggregates events from multiple external calendars into one unified, user-friendly interface. The app should not only merge events seamlessly but also allow users to manage invites and customize their experience.
+
+Technology to use
+Front End - React Native / Flutter
+Back end - FastAPI / Flask / Django / NodeJS
+Database - PostgreSQL / MongoDB / MySQL
+Hosting - User Choice
+Deliverables
+An android app that solves the core problem. There are extra points to add features and functionality to make the user experience smooth, have intuitive design, and create visual appeal.
+Click to collapse
+To do this project, you will be required to implement following features:
+1. Multi-Calendar Integration
+-
+Connect and sync with Apple Calendar, Google Calendar, and Outlook Calendar.
+-
+Fetch and update events in real-time
+2. Unified Calendar View
+-
+Display events from all connected calendars in one consolidated view.
+-
+Provide filters to toggle between sources (e.g., Google-only, Apple-only).
+3. Invite & Event Management
+-
+Allow users to create and add new events.
+-
+Support accepting or declining event invitations.
+4. Visual Indicators
+-
+Use distinct colors or icons for different calendar sources.
+-
+Highlight newly accepted invites with a unique style.
+5. User Experience
+-
+Provide day, week, and month views.
+-
+Keep navigation intuitive and fast.
+-
+Support quick event creation and editing.
+Final Evaluation & Winning Criteria
+1.
+Successful synchronization with Google, Apple, and Outlook calendars.
+2.
+Seamless handling of event invites with instant updates.
+3.
+Clear, visually appealing UI with customization options.
+4.
+Creative UX design that goes beyond a plain calendar app.
